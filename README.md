@@ -1,124 +1,197 @@
-# Hi there 👋 I'm x2bsynn
 
-**Computer Engineering Graduate | Aspiring Cloud Security Engineer | AWS & Cybersecurity Enthusiast**
+<div align="center">
 
-Welcome to my GitHub profile! I'm passionate about technology, cloud computing, cybersecurity, and building practical software solutions. I enjoy exploring how systems work, developing applications, and learning how to build secure, reliable, and scalable infrastructure.
+# Hey there, I'm Chris! 👋
 
-I'm continuously expanding my technical knowledge through hands-on projects, experimentation, and involvement in technology communities.
+**Jan Christian Wagan · @x2bsynn**
 
-### 🔭 Currently Working On
+Computer Engineering Graduate · Cloud & IT Infrastructure · Cybersecurity · Community Builder
 
-- **[AWSSBG-CDM Website](https://awssbg-cdm.live)** – Developing and maintaining the official website of the AWS Student Builder Group at Colegio de Muntinlupa, powered by AWS cloud services.
-- **[Personal Portfolio Website](https://jcwagan.tech)** – Building my personal portfolio to showcase my projects, technical experience, and work.
-- Exploring cloud infrastructure, cybersecurity, backend development, and application security.
+[![Portfolio](https://img.shields.io/badge/Portfolio-jcwagan.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.jcwagan.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jcwagan711)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jcwagan711@gmail.com)
 
-### 🚀 Featured Project
+</div>
 
-#### AWSSBG-CDM Website
-**Official Website of the AWS Student Builder Group – Colegio de Muntinlupa**
+## 👨‍💻 About Me
 
-A cloud-hosted organizational website designed to centralize community information, showcase events, manage officers, and support administrative operations.
+I'm Jan Christian Wagan, but you can call me **Chris** — a Computer Engineering graduate from Colegio de Muntinlupa, Philippines.
 
-**Key Features & Implementations:**
-- Public-facing website for organizational information and events.
-- Administrative dashboard with Amazon Cognito authentication.
-- Event management with draft and publish workflows.
-- Serverless backend using AWS Lambda and API Gateway.
-- Amazon DynamoDB integration for application data.
-- GitHub-integrated deployment through AWS Amplify.
-- Custom domain and SSL configuration.
+I have hands-on experience in cloud computing, serverless application development, IT infrastructure, networking, and technical support. I'm particularly interested in building secure, reliable, and scalable technology solutions.
 
-**Technologies:** JavaScript, HTML, CSS, Node.js, AWS Amplify, Amazon Cognito, AWS Lambda, Amazon API Gateway, Amazon DynamoDB, AWS IAM, and Amazon CloudWatch.
+Beyond engineering, I'm actively involved in technology communities, developer initiatives, and creating opportunities for aspiring technologists.
 
-🔗 [GitHub Repository](https://github.com/x2bsynn/awssbg-cdm-website) | [Live Website](https://awssbg-cdm.live)
+- ☁️ Building and maintaining cloud-powered applications.
+- 🔐 Exploring cloud security, infrastructure, and automation.
+- 🌐 Interested in open-source development and emerging technologies.
+- 🤝 Passionate about community building and knowledge sharing.
+- 🇵🇭 Based in the Philippines.
 
-### 🌱 Currently Learning
+## 🚀 Featured Projects
 
-- AWS Cloud Computing and Architecture
-- Cloud Security and Infrastructure Security
-- Cybersecurity Fundamentals and Practical Security
-- Full-Stack Web Development
-- Backend Development and REST API Design
-- Database Management and Application Security
+### AWSSBG-CDM Website
 
-### 🎯 Technical Interests
+**Cloud Infrastructure · Serverless Development · Web Applications**
 
-- Cloud Engineering & Cloud Security
-- Cybersecurity & Information Security
-- AWS Cloud Infrastructure and Serverless Computing
-- Network Administration and Security
-- Software and Web Application Development
-- Machine Learning and Digital Signal Processing
+The official website of the AWS Student Builder Group – Colegio de Muntinlupa, designed to centralize organizational information, showcase events, and support administrative operations.
 
-### 👯 Looking to Collaborate On
+**Key implementations:**
 
-- Open-source projects
-- Cloud-based applications and infrastructure
-- Cybersecurity and security-focused projects
-- Developer communities and technology initiatives
-- Automation and innovative software solutions
+- Cloud hosting and continuous deployment through AWS Amplify.
+- Administrative dashboard secured by Amazon Cognito.
+- REST API integration using Amazon API Gateway and AWS Lambda.
+- Application data management with Amazon DynamoDB.
+- Media storage using Amazon S3.
+- Infrastructure provisioning using AWS SAM.
+- Event management and publication workflows.
 
-### 🤝 Let's Connect!
+<details>
+<summary>View simplified AWS architecture</summary>
 
-Always open to learning, collaborating, and connecting with people who share an interest in technology, cloud computing, and cybersecurity.
+```mermaid
+flowchart TD
+    U["Users and Administrators"]
+    H["AWS Amplify Hosting"]
+    C["Amazon Cognito"]
+    A["Amazon API Gateway"]
+    L["AWS Lambda"]
+    D["Amazon DynamoDB"]
+    S["Amazon S3"]
+    M["Amazon CloudWatch"]
 
-## 🌐 Socials
+    U --> H
+    U --> C
+    U --> A
+    A --> L
+    L --> D
+    L --> S
+    L -. Monitoring .-> M
+```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jcwagan711)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/jcwagan711)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jcwagan711@gmail.com)
+</details>
 
-## 💻 Tech Stack
+[Repository](https://github.com/x2bsynn/awssbg-cdm-website) · [Live Website](https://www.awssbg-cdm.live)
 
-**Programming Languages**
+### LoveBirdID
 
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
+**Machine Learning · Python · Engineering Research**
 
-**Web Development**
+A Computer Engineering thesis project that explores non-invasive sex classification of lovebirds through vocalization and body mass using a hybrid Random Forest–Hidden Markov Model (RF-HMM) approach.
 
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2306B6D4.svg?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
+[Original Repository](https://github.com/x2bsynn/LoveBirdID) · [Version 2](https://github.com/x2bsynn/LoveBirdID_v2)
 
-**Cloud & Databases**
+### Starlight Birthday Template
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-%23FF9900.svg?style=flat-square&logo=awsamplify&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-%23FF9900.svg?style=flat-square&logo=awslambda&logoColor=white)
-![Amazon DynamoDB](https://img.shields.io/badge/DynamoDB-%234053D6.svg?style=flat-square&logo=amazondynamodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
+**Creative Development · Interactive 3D · Web Design**
 
-**Tools & Design**
+A customizable, mobile-friendly birthday reveal website featuring cinematic countdowns, celestial animations, interactive 3D flower bouquets, multilingual greetings, and personalized letters.
+
+[Repository](https://github.com/x2bsynn/starlight-birthday-template)
+
+### Personal Portfolio
+
+**Web Development · UI/UX · Cloud Hosting**
+
+My personal website showcasing my technical projects, professional background, community involvement, and creative work.
+
+[Visit Portfolio](https://www.jcwagan.tech)
+
+## 🛠️ Technical Stack
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
+![Cognito](https://img.shields.io/badge/Amazon_Cognito-DD344C?style=flat-square)
+![API Gateway](https://img.shields.io/badge/API_Gateway-8C4FFF?style=flat-square)
+![IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=flat-square)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square)
+![AWS SAM](https://img.shields.io/badge/AWS_SAM-232F3E?style=flat-square)
+
+### Networking & Security
+
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square)
+![VPN](https://img.shields.io/badge/VPN-334155?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-DC2626?style=flat-square)
+![Access Management](https://img.shields.io/badge/Access_Management-DD344C?style=flat-square)
+
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-663399?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-%23FF9A00.svg?style=flat-square&logo=adobeillustrator&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=x2bsynn&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=x2bsynn&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=x2bsynn&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🤝 Community & Leadership
+
+| Organization | Role |
+|---|---|
+| AWS Student Builder Group – Colegio de Muntinlupa | Former Student Builder Group Leader · Cohort 5 |
+| DEVCON Philippines – Manila Chapter | Assistant Vice President for Creatives |
+| n8n User Group Philippines | Workflow Officer |
+| AWS Student User Group Philippines | Former Information Officer |
+| AWS Student User Group Philippines | Former Lead Layout Officer |
+
+
+I believe technology becomes more meaningful when knowledge is shared, communities grow together, and opportunities are made accessible to others.
+
+## 🌱 Currently Exploring
+
+- Cloud architecture and cloud security
+- IT infrastructure and systems administration
+- Infrastructure as Code (IaC)
+- Automation and CI/CD
+- Application security and observability
+- Site reliability engineering
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=x2bsynn&show_icons=true&theme=github_dark&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=x2bsynn&show_icons=true&theme=default&hide_border=true" alt="Chris's GitHub statistics" width="460">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=x2bsynn&layout=compact&theme=github_dark&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=x2bsynn&layout=compact&theme=default&hide_border=true" alt="Most-used GitHub languages" width="340">
+</picture>
+
+[View my GitHub contributions](https://github.com/x2bsynn#js-contribution-activity)
+
+</div>
+
+## 📬 Let's Connect
+
+I'm always open to technical collaborations, open-source opportunities, professional connections, and meaningful conversations about technology.
+
+- **Portfolio:** [jcwagan.tech](https://www.jcwagan.tech)
+- **LinkedIn:** [Jan Christian Wagan](https://www.linkedin.com/in/jcwagan711)
+- **Email:** [jcwagan711@gmail.com](mailto:jcwagan711@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=x2bsynn&icon=2&color=8)](https://visitcount.itsvg.in)
 
+<div align="center">
 
-### 🔝 Top Contributed Repo
+**Always learning. Always building. Always securing.**
 
-![](https://github-contributor-stats.vercel.app/api?username=x2bsynn&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-*Always learning. Always building. Always securing.*
-
+</div>
